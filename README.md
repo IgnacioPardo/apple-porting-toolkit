@@ -41,17 +41,6 @@ Use one or more platform labels in each lesson. The starter source labels are `p
 
 Review the diff before publishing. Keep the public library focused on original code, reusable procedures, and sanitized findings. Game files, generated game code, captures, private links, and device or signing identifiers belong with the originating project.
 
-## Use from Codex
-
-Install the bundled skill once so it can find this checkout from other projects. Run these commands from the toolkit checkout.
-
-```sh
-mkdir -p "$HOME/.agents/skills"
-ln -s "$PWD/skills/apple-porting" "$HOME/.agents/skills/apple-porting"
-```
-
-In a new porting session, Codex can discover [Apple Porting](skills/apple-porting/SKILL.md) by topic. Invoke it explicitly with `$apple-porting` if needed. It uses this checkout to retrieve guidance and capture lessons. Keep the checkout at the linked location, and review and commit toolkit changes alongside the port milestone when ready.
-
 ## Development
 
 ```sh
